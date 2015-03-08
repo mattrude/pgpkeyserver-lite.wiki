@@ -27,8 +27,6 @@ http {
     error_log   /var/log/nginx/error.log;
     rewrite_log          on;
 
-    limit_req_zone $binary_remote_addr zone=sks:10m rate=3r/s;
-
     # SSH Configuration
     ssl_session_timeout  5m;
     ssl_prefer_server_ciphers   on;
