@@ -1,4 +1,4 @@
-
+This is the full [nginx](http://nginx.org) config file for a https/hkps setup. This file may be placed in directly in `/etc/nginx/nginx.conf`. You must modify `###-IPv4-address-###` and if you have a IPv6 address, also change `###-IPv4-address-###`.
 
 ```
 #/etc/nginx/nginx.conf
